@@ -32,7 +32,7 @@ Each repository is codenamed after a metallurgical element or alloy reflecting i
 | **[`titanium`](https://github.com/smelt-labs/titanium)** | Headless Commerce & Strict Inventory Locking Engine | MedusaJS / Bagisto | Laravel, PostgreSQL, Redis |
 | **[`cobalt`](https://github.com/smelt-labs/cobalt)** | Multi-Tenant AI Document RAG & Async Ingestion Pipeline | PrivateGPT / Khoj | Python, LlamaIndex, Redis |
 | **[`mercury`](https://github.com/smelt-labs/mercury)** | Distributed Appointment & Timezone Scheduling Engine | Cal.com | Laravel, Filament, Redis |
-| **[`tungsten`](https://github.com/smelt-labs/tungsten)** | Dynamic Schema Form Builder & Real-Time Analytics | Formbricks | Laravel, PostgreSQL (JSONB) |
+| **[`tungsten`](https://github.com/smelt-labs/tungsten)** | Dynamic Schema Form Builder & Real-Time Analytics | Formbricks | Rust (Axum), PostgreSQL (JSONB), React |
 | **[`beacon`](https://github.com/smelt-labs/beacon)** | Low-Footprint Uptime Monitoring & Incident Alerting | Uptime Kuma | Rust (Axum), SQLite (SQLx), React |
 
 ---
