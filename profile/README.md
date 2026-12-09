@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Ganti URL src dengan path logo setelah di-upload ke folder assets/ di repo .github -->
-  <img src="./assets/smelt-labs-logo.png" alt="smelt-labs logo" width="140" />
+  <img src="./smelt-labs-logo.jpeg" alt="smelt-labs logo" width="140" />
   <h1>smelt-labs</h1>
   <p><strong>Refining open-source architectures into production-grade engineering systems.</strong></p>
 
