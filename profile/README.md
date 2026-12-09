@@ -33,7 +33,7 @@ Each repository is codenamed after a metallurgical element or alloy reflecting i
 | **[`cobalt`](https://github.com/smelt-labs/cobalt)** | Multi-Tenant AI Document RAG & Async Ingestion Pipeline | PrivateGPT / Khoj | Python, LlamaIndex, Redis |
 | **[`mercury`](https://github.com/smelt-labs/mercury)** | Distributed Appointment & Timezone Scheduling Engine | Cal.com | Laravel, Filament, Redis |
 | **[`tungsten`](https://github.com/smelt-labs/tungsten)** | Dynamic Schema Form Builder & Real-Time Analytics | Formbricks | Laravel, PostgreSQL (JSONB) |
-| **[`beacon`](https://github.com/smelt-labs/beacon)** | Low-Footprint Uptime Monitoring & Incident Alerting | Uptime Kuma | Go, Redis Pub/Sub |
+| **[`beacon`](https://github.com/smelt-labs/beacon)** | Low-Footprint Uptime Monitoring & Incident Alerting | Uptime Kuma | Rust (Axum), SQLite (SQLx), React |
 
 ---
 
