@@ -32,6 +32,7 @@ Each repository is codenamed after a metallurgical element or alloy reflecting i
 | **[`tungsten`](https://github.com/smelt-labs/tungsten)** | Dynamic Schema Form Builder & Real-Time Analytics | Formbricks | Rust (Axum), PostgreSQL (JSONB), React |
 | **[`beacon`](https://github.com/smelt-labs/beacon)** | Low-Footprint Uptime Monitoring & Incident Alerting | Uptime Kuma | Rust (Axum), SQLite (SQLx), React |
 | **[`prism`](https://github.com/smelt-labs/prism)** | Privacy-First, Cookie-Free Web Analytics Engine | Umami | Rust (Axum), PostgreSQL, React |
+| **[`ferrum`](https://github.com/smelt-labs/ferrum)** | Omnichannel Customer Support & Engagement Engine | Chatwoot | Rust (Axum), PostgreSQL, React |
 
 ---
 
